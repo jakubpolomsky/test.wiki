@@ -1,3 +1,3 @@
 # Test
 
-**[DE](https://github.com/jakubpolomsky/test/Home-de-DE)**
+**[DE](https://github.com/jakubpolomsky/test/wiki/Home-de-DE)**
