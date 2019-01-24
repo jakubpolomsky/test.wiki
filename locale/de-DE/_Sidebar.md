@@ -1,7 +1,7 @@
 <details>
-<summary>![DE](img/flags/de_flag.png)</summary>
+<summary><img src="https://github.com/jakubpolomsky/test/wiki/img/flags/de_flag.png"></summary>
 <br> 
-[![EN](img/flags/en_flag.png)](https://github.com/jakubpolomsky/test/wiki/Home)
+<a href="https://github.com/jakubpolomsky/test/wiki/Home"><img src="https://github.com/jakubpolomsky/test/wiki/img/flags/en_flag.png"></a>
 </detail>
 
 # **[Startseite](https://github.com/jakubpolomsky/test/wiki/Home-de-DE)**
