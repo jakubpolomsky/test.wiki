@@ -1,2 +1,2 @@
-<a href="https://github.com/jakubpolomsky/test/wiki/Home"><img src="https://github.com/jakubpolomsky/test/wiki/img/flags/en_flag.png"></a> <a href="https://github.com/jakubpolomsky/test/wiki/Home-de-DE"><img src="https://github.com/jakubpolomsky/test/wiki/img/flags/de_flag.png"></a>
+<a href="https://github.com/jakubpolomsky/test/wiki/Home"><img src="https://github.com/jakubpolomsky/test/wiki/img/flags/en_flag.png"></a> <a style="border:2px dashed blue" href="https://github.com/jakubpolomsky/test/wiki/Home-de-DE"><img src="https://github.com/jakubpolomsky/test/wiki/img/flags/de_flag.png"></a>
 # **[Startseite](https://github.com/jakubpolomsky/test/wiki/Home-de-DE)**
