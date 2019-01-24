@@ -1,5 +1,5 @@
 <details>
-<summary>![EN](https://github.com/jakubpolomsky/wiki/img/flags/en_flag.png)</summary>
+<summary>![EN](https://github.com/jakubpolomsky/test/wiki/img/flags/en_flag.png)</summary>
 <br>
 [![DE](img/flags/de_flag.png)](https://github.com/jakubpolomsky/test/wiki/Home-de-DE)
 </detail>
